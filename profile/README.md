@@ -6,7 +6,7 @@
 
 Read that one first: its README explains what Pronis does and how to install it, and its installer clones every other repository here.
 
-- **Try the app** on Windows, Linux or Android ([download](https://github.com/pronis/engine/releases/latest)), with a model on your computer, your own API key, or a friend's Pronis.
+- **Try the app** on Windows, Linux or Android ([download](https://github.com/pronis/engine/releases/latest)), with a model on your computer (Ollama installed), your own API key, or a friend's Pronis.
 - **Run your own box**, a Linux computer running all of Pronis: [install it](https://github.com/pronis/pronis#your-own-box-linux), or [let your coding agent do it](https://github.com/pronis/pronis#or-let-your-coding-agent-do-it).
 
 <details>
